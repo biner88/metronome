@@ -1,3 +1,7 @@
+## 2.0.14
+
+* Fix the deprecated iOS Bluetooth HFP option and raise the minimum iOS deployment target to 15.0.
+
 ## 2.0.13
 
 * Add the `manageAudioSession` parameter to `Metronome.init`.

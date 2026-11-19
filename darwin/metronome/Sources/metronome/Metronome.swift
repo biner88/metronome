@@ -44,7 +44,7 @@ class Metronome {
                 try audioSession.setCategory(
                     .playAndRecord,
                     mode: .videoRecording,
-                    options: [.allowBluetooth, .allowBluetoothA2DP, .defaultToSpeaker, .mixWithOthers]
+                    options: [.allowBluetoothHFP, .allowBluetoothA2DP, .defaultToSpeaker, .mixWithOthers]
                 )
 
                 try audioSession.setActive(true)
